@@ -1,4 +1,7 @@
-<?php namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Providers;
+<?php
+
+declare(strict_types=1);
+namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Providers;
 
 use Illuminate\Support\ServiceProvider;
 use professionalweb\IntegrationHub\IntegrationHubAggregation\Models\AggregationOptions;

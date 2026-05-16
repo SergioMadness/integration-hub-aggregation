@@ -1,4 +1,7 @@
-<?php namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Providers;
+<?php
+
+declare(strict_types=1);
+namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Providers;
 
 use Illuminate\Foundation\Support\Providers\EventServiceProvider as ServiceProvider;
 use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\Events\EventToProcess;

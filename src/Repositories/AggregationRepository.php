@@ -1,4 +1,7 @@
-<?php namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Repositories;
+<?php
+
+declare(strict_types=1);
+namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Repositories;
 
 use Illuminate\Support\Carbon;
 use professionalweb\lms\Common\Abstractions\BaseRepository;
@@ -21,11 +24,6 @@ class AggregationRepository extends BaseRepository implements IAggregationReposi
 
     /**
      * Aggregate and save data
-     *
-     * @param string $namespace
-     * @param string $id
-     * @param array  $data
-     * @param bool   $autoCreate
      *
      * @return Aggregation
      */
@@ -57,9 +55,6 @@ class AggregationRepository extends BaseRepository implements IAggregationReposi
     /**
      * Get data by namespace and id
      *
-     * @param string $namespace
-     * @param string $id
-     *
      * @return array|null
      */
     public function getData(string $namespace, string $id): ?array
@@ -72,8 +67,6 @@ class AggregationRepository extends BaseRepository implements IAggregationReposi
 
     /**
      * Get last item date
-     *
-     * @param string $namespace
      *
      * @return Carbon
      */

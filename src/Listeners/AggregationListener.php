@@ -1,4 +1,7 @@
-<?php namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Listeners;
+<?php
+
+declare(strict_types=1);
+namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Listeners;
 
 use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\EventData;
 use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\Events\EventToProcess;
@@ -7,11 +10,6 @@ use professionalweb\IntegrationHub\IntegrationHubAggregation\Interfaces\Aggregat
 
 class AggregationListener
 {
-    /**
-     * @param EventToProcess $eventToProcess
-     *
-     * @return EventData
-     */
     public function handle(EventToProcess $eventToProcess): EventData
     {
         if ($eventToProcess->getProcessOptions()->getSubsystemId() === GetItemSubsystem::GET_AGGREGATED_ITEM_SUBSYSTEM) {

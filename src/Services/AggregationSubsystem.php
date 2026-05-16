@@ -1,4 +1,7 @@
-<?php namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Services;
+<?php
+
+declare(strict_types=1);
+namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Services;
 
 use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\EventData;
 use professionalweb\IntegrationHub\IntegrationHubAggregation\Models\db\Aggregation;
@@ -14,9 +17,6 @@ class AggregationSubsystem implements IAggregationSubsystem
 {
     use UseAggregationRepository;
 
-    /**
-     * @var ProcessOptions
-     */
     private ProcessOptions $processOptions;
 
     public function __construct(AggregationRepository $repository)
@@ -26,10 +26,6 @@ class AggregationSubsystem implements IAggregationSubsystem
 
     /**
      * Set options with values
-     *
-     * @param ProcessOptions $options
-     *
-     * @return Subsystem
      */
     public function setProcessOptions(ProcessOptions $options): Subsystem
     {
@@ -40,8 +36,6 @@ class AggregationSubsystem implements IAggregationSubsystem
 
     /**
      * Get available options
-     *
-     * @return SubsystemOptions
      */
     public function getAvailableOptions(): SubsystemOptions
     {
@@ -50,10 +44,6 @@ class AggregationSubsystem implements IAggregationSubsystem
 
     /**
      * Process event data
-     *
-     * @param EventData $eventData
-     *
-     * @return EventData
      */
     public function process(EventData $eventData): EventData
     {
@@ -73,9 +63,6 @@ class AggregationSubsystem implements IAggregationSubsystem
         ]);
     }
 
-    /**
-     * @return ProcessOptions
-     */
     public function getProcessOptions(): ProcessOptions
     {
         return $this->processOptions;

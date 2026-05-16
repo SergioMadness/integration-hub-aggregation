@@ -1,4 +1,7 @@
-<?php namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Services;
+<?php
+
+declare(strict_types=1);
+namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Services;
 
 use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\EventData;
 use professionalweb\IntegrationHub\IntegrationHubAggregation\Models\GetItemOptions;
@@ -17,9 +20,6 @@ class GetAggregatedItemSubsystem implements GetItemSubsystem
 {
     use UseAggregationRepository;
 
-    /**
-     * @var ProcessOptions
-     */
     private ProcessOptions $processOptions;
 
     public function __construct(AggregationRepository $repository)
@@ -29,10 +29,6 @@ class GetAggregatedItemSubsystem implements GetItemSubsystem
 
     /**
      * Set options with values
-     *
-     * @param ProcessOptions $options
-     *
-     * @return Subsystem
      */
     public function setProcessOptions(ProcessOptions $options): Subsystem
     {
@@ -43,8 +39,6 @@ class GetAggregatedItemSubsystem implements GetItemSubsystem
 
     /**
      * Get available options
-     *
-     * @return SubsystemOptions
      */
     public function getAvailableOptions(): SubsystemOptions
     {
@@ -53,10 +47,6 @@ class GetAggregatedItemSubsystem implements GetItemSubsystem
 
     /**
      * Process event data
-     *
-     * @param EventData $eventData
-     *
-     * @return EventData
      */
     public function process(EventData $eventData): EventData
     {
@@ -68,9 +58,6 @@ class GetAggregatedItemSubsystem implements GetItemSubsystem
         );
     }
 
-    /**
-     * @return ProcessOptions
-     */
     public function getProcessOptions(): ProcessOptions
     {
         return $this->processOptions;

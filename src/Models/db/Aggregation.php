@@ -1,4 +1,7 @@
-<?php namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Models\db;
+<?php
+
+declare(strict_types=1);
+namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Models\db;
 
 use Illuminate\Support\Carbon;
 use professionalweb\lms\Common\Abstractions\UUIDModel;
@@ -36,7 +39,6 @@ class Aggregation extends UUIDModel implements Model
     /**
      * Get data by name
      *
-     * @param string $name
      * @param        $default
      *
      * @return mixed
