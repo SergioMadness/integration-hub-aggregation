@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Models\db;
 
 use Illuminate\Support\Carbon;
-use professionalweb\lms\Common\Abstractions\UUIDModel;
-use professionalweb\lms\Common\Interfaces\Models\Model;
+use professionalweb\IntegrationHub\IntegrationHubDB\Abstractions\UUIDModel;
+use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\Models\Model;
 
 /**
  * Model to work with aggregations

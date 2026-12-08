@@ -3,7 +3,7 @@
 declare(strict_types=1);
 namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Interfaces\Repositories;
 
-use professionalweb\lms\Common\Interfaces\Repositories\Repository;
+use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\Repositories\Repository;
 use professionalweb\IntegrationHub\IntegrationHubAggregation\Models\db\Aggregation;
 
 /**

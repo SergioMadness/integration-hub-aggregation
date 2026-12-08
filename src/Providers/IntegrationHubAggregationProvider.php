@@ -5,6 +5,7 @@ namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Providers;
 
 use Illuminate\Support\ServiceProvider;
 use professionalweb\IntegrationHub\IntegrationHubAggregation\Models\AggregationOptions;
+use professionalweb\IntegrationHub\IntegrationHubAggregation\Models\GetItemOptions;
 use professionalweb\IntegrationHub\IntegrationHubAggregation\Interfaces\GetItemSubsystem;
 use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\Services\SubsystemPool;
 use professionalweb\IntegrationHub\IntegrationHubAggregation\Services\AggregationSubsystem;
@@ -24,6 +25,7 @@ class IntegrationHubAggregationProvider extends ServiceProvider
             /** @var SubsystemPool $pool */
             $pool = app(SubsystemPool::class);
             $pool->register(trans('IntegrationHubAggregation::common.name'), AggregationSubsystem::AGGREGATION_SUBSYSTEM, new AggregationOptions());
+            $pool->register(trans('IntegrationHubAggregation::common.get-item'), GetItemSubsystem::GET_AGGREGATED_ITEM_SUBSYSTEM, new GetItemOptions());
         });
     }
 

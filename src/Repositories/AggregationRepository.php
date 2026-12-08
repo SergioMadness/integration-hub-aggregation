@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace professionalweb\IntegrationHub\IntegrationHubAggregation\Repositories;
 
 use Illuminate\Support\Carbon;
-use professionalweb\lms\Common\Abstractions\BaseRepository;
+use professionalweb\IntegrationHub\IntegrationHubDB\Abstractions\BaseRepository;
 use professionalweb\IntegrationHub\IntegrationHubAggregation\Models\db\Aggregation;
 use professionalweb\IntegrationHub\IntegrationHubAggregation\Interfaces\Repositories\AggregationRepository as IAggregationRepository;
 

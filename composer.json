@@ -16,7 +16,7 @@
     "php": ">=8.4",
     "laravel/framework": "^13.0",
     "professionalweb/integration-hub-common": "dev-develop",
-    "professionalweb/lms-common": "dev-develop"
+    "professionalweb/integration-hub-db": "dev-develop"
   },
   "require-dev": {
   },
